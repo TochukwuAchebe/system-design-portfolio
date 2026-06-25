@@ -1,0 +1,17 @@
+name: Case study improvement
+description: Improve or add a system design case study.
+title: "[case-study] "
+labels: ["case-study", "portfolio"]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed change
+    validations:
+      required: true

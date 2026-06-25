@@ -1,0 +1,7 @@
+flowchart LR
+  User["Workspace user"] --> Frontend["BuildAI frontend"]
+  Frontend --> API["Backend API"]
+  API --> DB["PostgreSQL"]
+  API --> Runtime["Agent runtime"]
+  Runtime --> Providers["LLM providers"]
+  API --> Billing["Billing and usage"]
