@@ -2,7 +2,13 @@
 
 Status: technical product portfolio / architecture case studies
 
+Last updated: 11 August 2026.
+
 This repository contains system design case studies across my product and platform work. It is written for technical hiring managers, platform leaders, and product leaders reviewing my judgment across AI products, APIs, developer platforms, integrations, and systems architecture.
+
+## Latest Case-Study Context
+
+The current work behind these case studies includes BuildAI evaluation and governed-execution boundaries, Nexra's authenticated developer-console product stories, and Synaptiq's workspace-scoped engineering control plane. The source systems distinguish implementation, setup-gated provider capability, deployment candidate, and live production evidence; this portfolio preserves that distinction.
 
 ## Positioning
 
